@@ -1,0 +1,7 @@
+
+State Machine - |StateMachine2|SM1:inst|atual_state
+Name atual_state.E3 atual_state.E2 atual_state.E1 atual_state.E0 
+atual_state.E0 0 0 0 0 
+atual_state.E1 0 0 1 1 
+atual_state.E2 0 1 0 1 
+atual_state.E3 1 0 0 1 

@@ -1,0 +1,11 @@
+Fitter Status : Successful - Wed Jun 03 20:39:52 2026
+Quartus Prime Version : 17.1.0 Build 590 10/25/2017 SJ Lite Edition
+Revision Name : StateMachine2
+Top-level Entity Name : StateMachine2
+Family : MAX V
+Device : 5M40ZM64C4
+Timing Models : Final
+Total logic elements : 6 / 40 ( 15 % )
+Total pins : 5 / 30 ( 17 % )
+Total virtual pins : 0
+UFM blocks : 0 / 1 ( 0 % )

@@ -1,0 +1,28 @@
+|StateMachine2
+Z[0] <= SM1:inst.Z[0]
+Z[1] <= SM1:inst.Z[1]
+CLK => SM1:inst.CLK
+RST => SM1:inst.RST
+A => SM1:inst.A
+
+
+|StateMachine2|SM1:inst
+CLK => atual_state~1.DATAIN
+RST => Z.OUTPUTSELECT
+RST => Z.OUTPUTSELECT
+RST => reg_state.E3_109.ACLR
+RST => reg_state.E2_127.ACLR
+RST => reg_state.E1_145.ACLR
+RST => reg_state.E0_163.PRESET
+A => Selector1.IN3
+A => Selector2.IN3
+A => Selector3.IN3
+A => Selector0.IN3
+A => Selector2.IN2
+A => Selector0.IN2
+A => Selector1.IN2
+A => Selector3.IN2
+Z[0] <= Z.DB_MAX_OUTPUT_PORT_TYPE
+Z[1] <= Z.DB_MAX_OUTPUT_PORT_TYPE
+
+
